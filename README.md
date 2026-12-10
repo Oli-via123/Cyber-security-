@@ -14,7 +14,3 @@ My Profile:https://tryhackme.com/p/ugwuchidinma75
 
 Assignments:
 Linux Practical Assignment - Chidinma Ugwu Linux Practical Assignment PDF.Etc
-
-Na so e be. For the TryHackMe Practice part, you go paste your TryHackMe stuff there by yourself. For Assignments part, you go paste your assignment stuff there by yourself.
-
-You want make I add anything again for under Etc?
